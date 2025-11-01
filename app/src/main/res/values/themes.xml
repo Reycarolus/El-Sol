@@ -1,0 +1,27 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.ElSol" parent="Theme.Material3.DayNight.NoActionBar">
+
+        <!-- Para el fondo del menú y otras "superficies" -->
+        <item name="colorSurface">@color/md_theme_dark_surface</item>
+
+        <!-- Para el texto que aparece sobre las "superficies" -->
+        <item name="colorOnSurface">@color/md_theme_dark_onSurface</item>
+
+        <!-- También es bueno ajustar el color del texto secundario para que sea visible -->
+        <item name="colorOnSurfaceVariant">@color/material_grey_300</item>
+
+    </style>
+
+    <style name="PlanetDataText">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginStart">8dp</item>
+        <item name="android:layout_marginTop">4dp</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+
+
+    <style name="Theme.ElSol" parent="Base.Theme.ElSol" />
+</resources>
+    

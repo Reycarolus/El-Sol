@@ -1,0 +1,25 @@
+<!-- En res/values/themes.xml -->
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Theme.ElSol" parent="Theme.Material3.DayNight.NoActionBar">
+
+        <!-- ===== CONFIGURACIÓN DE LA TOOLBAR ===== -->
+        <!-- 1. Color principal de la app (se usará para la Toolbar) -->
+        <item name="colorPrimary">@color/orange_primary</item>
+        <!-- 2. Color del texto y los iconos que van SOBRE el color primario -->
+        <item name="colorOnPrimary">@color/white</item>
+
+        <!-- ===== CONFIGURACIÓN DE LA STATUS BAR ===== -->
+        <!-- 3. Color de la barra de estado -->
+        <item name="colorPrimaryDark">@color/orange_dark</item>
+        <!-- Forzamos que la barra de estado use colorPrimaryDark -->
+        <item name="android:statusBarColor">?attr/colorPrimaryDark</item>
+
+        <!-- ===== CONFIGURACIÓN DEL MENÚ DESPLEGABLE (ya lo tenías) ===== -->
+        <!-- Fondo gris oscuro para el menú emergente -->
+        <item name="colorSurface">@color/md_theme_dark_surface</item>
+        <!-- Texto blanco para el menú emergente -->
+        <item name="colorOnSurface">@color/md_theme_dark_onSurface</item>
+
+    </style>
+</resources>
